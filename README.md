@@ -43,7 +43,7 @@ Here are some ideas to get you started:
 
 I work on **generative models** and how to make them work better — from improving the quality and diversity of generated images to reducing the memory cost of video generation. I enjoy taking a research question through implementation, experiments, and analysis, and understanding the trade-offs behind the results.
 
-Currently studying **Advanced Computing (Honours)** at the **Australian National University**, specialising in **Machine Learning**.
+Currently studying **Bachelor of Advanced Computing (Honours)** at the **Australian National University**, specialising in **Machine Learning**.
 
 - 🔬 &nbsp;Worked on **inference-time optimisation** for text-to-image **diffusion**.
 - 🛠️ &nbsp;Hands-on experience with **diffusion and flow models**, **model training**, and **KV-cache quantisation**.

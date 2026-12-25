@@ -45,7 +45,7 @@ I work on **generative models** and how to make them work better — from improv
 
 Currently studying **Advanced Computing (Honours)** at the **Australian National University**, specialising in **Machine Learning**.
 
-- 🔬 &nbsp;Worked on **inference-time optimisation** for text-to-image diffusion.
+- 🔬 &nbsp;Worked on **inference-time optimisation** for text-to-image **diffusion**.
 - 🛠️ &nbsp;Hands-on experience with **diffusion and flow models**, **model training**, and **KV-cache quantisation**.
 - 🌱 &nbsp;Exploring **controllable generation** and **spatial and temporal consistency** in visual generative models.
 

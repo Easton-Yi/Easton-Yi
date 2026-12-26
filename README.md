@@ -67,7 +67,7 @@ Currently studying **Bachelor of Advanced Computing (Honours)** at the **Austral
 
 **Improving the quality–diversity trade-off in text-to-image diffusion.**
 
-An independent research project combining **white-floor initial noise design** with **joint latent refinement during denoising**, without updating model weights. Evaluated on **SDXL-Turbo** and **FLUX.2 Klein**, with perceptual diversity gains of approximately **40–60% over white-noise initialisation** in tested settings. Studies generation quality, text alignment, and diversity through quantitative evaluation and visual comparisons.
+An independent research project combining **diversity-oriented noise design** with **quality-guided refinement**, without retraining the model. Evaluated on **SDXL-Turbo and FLUX.2 Klein**, FloorRefine achieves approximately **43% and 90% higher DreamSim diversity** than white-noise generation, respectively, with predicted preference remaining near baseline levels. Its noise designs also improve predicted preference over stronger pink noise at similar diversity. Compared with the evaluated 149-update DivGen configuration, FloorRefine achieves **higher predicted preference with approximately 85% less optimisation time**. Visual comparisons show broader variation in object design, colour, viewpoint and composition, alongside improved local detail after refinement.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
